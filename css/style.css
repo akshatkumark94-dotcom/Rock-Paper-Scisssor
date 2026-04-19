@@ -1,0 +1,52 @@
+
+        body{
+
+            background-color: rgb(25, 25, 25);
+            color: white;
+            font-family: Arial;
+        }
+
+        .change{
+
+            font-size: 25px;
+            font-weight: bold ;
+
+        }
+
+        .image{
+
+            height: 50px;
+
+        }
+
+        .imgCh{
+
+            background-color: rgb(25, 25, 25);
+            border: 2px solid white;
+                  /*width, type of border, color */
+            width: 130px;
+            height: 130px;
+            border-radius: 65px;
+            margin-right: 10px;
+            cursor:pointer;
+        }
+
+        .para{
+
+            font-size:25px;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+
+        .reset{
+
+            padding: 10px;
+            margin-top: 20px;
+            border: none;
+            cursor:pointer;
+        }
+
+        .adj{
+
+            margin-top:40px;
+        }

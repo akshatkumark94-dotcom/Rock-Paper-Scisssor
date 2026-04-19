@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock paper game</title>
+    <link
+    rel="stylesheet"
+    href="css/style.css">
+</head>
+<body>
+    <p class="change">Rock Paper Game </p>
+  <button 
+  onclick="
+  
+    play('rock');
+    " class="imgCh">
+  <img src="assets/rock-emoji.png" class="image"></button>
+
+  <button 
+  onclick="  play('paper');"
+  class="imgCh">
+    
+ 
+  <img src="assets/paper-emoji.png" class="image"> </button>
+
+
+  <button 
+  onclick=" 
+    play('scissor');"
+    class="imgCh">
+  <img src="assets/scissors-emoji.png" class="image"></button>
+   
+  <p class="out para" ></p>
+
+  <p class=" yuMove" ></p>
+  <p class = "js adj"> </p>
+  <button
+    onclick=" 
+    score.win=0;
+     score.lose=0;
+     score.tie=0;
+     localStorage.removeItem('score'); 
+     update()"
+     class="reset" 
+     >reset</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
